@@ -29,7 +29,7 @@ def tampilkan_halaman_data_penjualan():
         """
 
         df = pd.read_sql(query, conn)
-         # DIAGNOSTIK DATA DATABASE
+        # DIAGNOSTIK DATA DATABASE
         st.write("Jumlah data terbaca:", len(df))
 
         if not df.empty:
@@ -38,6 +38,7 @@ def tampilkan_halaman_data_penjualan():
 
             st.write("Contoh 5 data dari database:")
             st.dataframe(df.head(5))
+
         if df.empty:
             st.info("Belum ada transaksi penjualan.")
 
